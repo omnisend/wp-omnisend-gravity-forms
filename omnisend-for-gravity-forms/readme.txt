@@ -3,9 +3,9 @@ Plugin Name: Omnisend for Gravity Forms Add-On
 Contributors: Omnisend
 Tags: Gravity forms, form, email marketing, web tracking, subscriber collection
 Requires at least: 4.7.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.3.1
+Stable tag: 1.3.2
 License: GPLv3 or later
 URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -60,6 +60,9 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 7. Convert more visitors with highly-targeted landing pages
 
 == Changelog ==
+
+= 1.3.2 =
+* Confirmed compatibility with WordPress 7.2.
 
 = 1.3.1 =
 * Confirmed compatibility with WordPress 7.1.
